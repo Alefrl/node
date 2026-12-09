@@ -1,0 +1,11 @@
+{
+  "name": "01-echo-server-tcp",
+  "version": "1.0.0",
+  "description": "Echo Server TCP in Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "client": "node client.js"
+  },
+  "license": "ISC"
+}
